@@ -590,3 +590,4 @@ The notification platform provides:
 * Scalable Architecture
 * Optimized Database Queries
 * Responsive Frontend Experience
+![alt text](<Screenshot 2026-06-10 133827.png>) ![alt text](<Screenshot 2026-06-10 134021.png>) ![alt text](<Screenshot 2026-06-10 134200.png>) ![alt text](<Screenshot 2026-06-10 134230.png>) ![alt text](<Screenshot 2026-06-10 134242.png>) ![alt text](<Screenshot 2026-06-10 134253.png>)
